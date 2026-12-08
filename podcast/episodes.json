@@ -1,104 +1,110 @@
 {
- "europe-autumn-2026": {
-  "zh_title": "躁动的秋天：2026年欧洲政治形势与经济走向",
-  "zh_summary": "示威潮、选举周期、能源冲击与美国中期选举，正在同时塑造欧洲的下一步。",
-  "en_title": "A Restless Autumn: Europe's Politics and Economy in 2026",
-  "en_summary": "Protests, an election cycle, an energy shock and the US midterms are shaping Europe's next steps at the same time."
- },
- "us-midterms-europe-2026": {
-  "zh_title": "蓝色浪潮之后：美国中期选举结果与欧洲经济的下一步",
-  "zh_summary": "美国国会易手、欧元区通胀破4%，欧洲面对的是一个更受牵制的国会和一个手握行政权的总统。",
-  "en_title": "After the Blue Wave: The US Midterm Results and What Comes Next for Europe's Economy",
-  "en_summary": "Congress has changed hands and eurozone inflation has passed 4%. Europe now faces a more constrained Congress and a president who keeps his executive power."
- },
- "hormuz-after-midterms-2026": {
-  "zh_title": "期限，而非开关：中期选举之后的霍尔木兹海峡",
-  "zh_summary": "选举改变的是战争的期限，而不是特朗普手里的开关。未来两个月反而是风险最高的窗口。",
-  "en_title": "A Deadline, Not a Switch: The Strait of Hormuz After the Midterms",
-  "en_summary": "The election changed the war's deadline, not Trump's switch. The next two months may be the riskiest window for the Strait of Hormuz."
- },
- "cloud-notes-1-digital-home": {
-  "zh_title": "云上折腾记（一）：一个域名，撑起一个小小的数字家园",
-  "zh_summary": "从买下一个域名开始，邮箱、博客、播客和自动更新的数据，一样样搬了进来。",
-  "en_title": "Cloud Tinkering (1): One Domain, One Small Digital Home",
-  "en_summary": "It started with buying a domain. Then the mailbox, the blog, the podcast and the self-updating data moved in, one by one."
- },
- "cloud-notes-2-cloud-computer": {
-  "zh_title": "云上折腾记（二）：一台云端电脑，和几台爱睡觉的服务器",
-  "zh_summary": "手机是遥控器，电脑在云上。免费机器很慷慨，但它们会睡觉，也有规矩。",
-  "en_title": "Cloud Tinkering (2): A Computer in the Cloud, and a Few Servers That Love to Sleep",
-  "en_summary": "The phone is the remote; the computer is in the cloud. Free machines are generous, but they sleep, and they have rules."
- },
- "cloud-notes-3-ai-home": {
-  "zh_title": "云上折腾记（三）：给 AI 安个家，再给它一双手",
-  "zh_summary": "AI 有了家，就能随叫随到；有了工具，才能真正替你做事。",
-  "en_title": "Cloud Tinkering (3): A Home for an AI, Then a Pair of Hands",
-  "en_summary": "With a home, an AI is there whenever you call. With tools, it can actually get things done."
- },
- "israel-far-right-2026": {
-  "zh_title": "以色列极右翼时代即将结束？",
-  "zh_summary": "本-格维尔和斯莫特里奇大概率会离开政府，但以色列的右倾不会跟着离开。附带概率的预测，一年后可对账。",
-  "en_title": "Is Israel's Far-Right Era About to End?",
-  "en_summary": "Ben-Gvir and Smotrich will most likely leave government, but Israel's rightward shift will not leave with them. Forecasts with probabilities, to check in a year."
- },
- "time-order-ai-chat": {
-  "zh_title": "我和 AI 聊了一下午：时间到底存不存在",
-  "zh_summary": "读罗韦利《时间的秩序》时和 AI 的一场对话：宇宙对讲机、粗粒化、上帝视角和神盾局的时间流。",
-  "en_title": "An Afternoon Talking With an AI: Does Time Really Exist?",
-  "en_summary": "A conversation with an AI while reading Rovelli's The Order of Time: a cosmic walkie-talkie, coarse-graining, a God's-eye view and the S.H.I.E.L.D. time stream."
- },
- "axial-age-1-four-questions": {
-  "zh_title": "轴心时代随笔（一）：同一时代，四种问题",
-  "zh_summary": "地理提供了舞台，贸易和辩论才是演员。",
-  "en_title": "Axial Age Essays (I): One Age, Four Questions",
-  "en_summary": "Geography built the stage, but trade and debate were the actors."
- },
- "axial-age-2-suffering-calm": {
-  "zh_title": "轴心时代随笔（二）：苦、轮回，与海边的平静",
-  "zh_summary": "要分清“不再受苦”和“一直快乐”。执着于永远快乐，仍然是渴爱。",
-  "en_title": "Axial Age Essays (II): Suffering, Samsara, and Calm by the Sea",
-  "en_summary": "\"No longer suffering\" and \"always being happy\" are different things. Clinging to eternal happiness is still craving."
- },
- "axial-age-3-nile-scales": {
-  "zh_title": "轴心时代随笔（三）：尼罗河与天平",
-  "zh_summary": "天平上称心脏，洪水后量土地，是同一个逻辑：用客观标准对抗混乱。",
-  "en_title": "Axial Age Essays (III): The Nile and the Scales",
-  "en_summary": "Weighing a heart and measuring fields after a flood follow one logic: hold chaos at bay with an objective standard."
- },
- "axial-age-4-alexander": {
-  "zh_title": "轴心时代随笔（四）：从宇宙到个人，以及亚历山大的逻辑",
-  "zh_summary": "宏大的宇宙理论退到后面，走到前面的是一份份“生存指南”。",
-  "en_title": "Axial Age Essays (IV): From the Cosmos to the Self, and the Logic of Alexander",
-  "en_summary": "Grand theories of the cosmos retreated, and one survival guide after another came to the fore."
- },
- "transatlantic-intentions-2026-11": {
-  "zh_title": "各打各的算盘：欧美政经的意图与下一步",
-  "zh_summary": "央行在照着剧本走，真正的变数在两份预算上：欧盟的七年预算和法国的年度预算，都会在12月17日前后到关口。",
-  "en_title": "Everyone Has an Angle: Intentions and Next Moves in Transatlantic Politics and Economics",
-  "en_summary": "The central banks are following the script. The real uncertainty lies in two budgets, the EU's seven-year budget and France's annual one, and both hit their deadlines around December 17."
- },
- "spain-election-2026": {
-  "zh_title": "西班牙11·29大选前瞻：悬念不在谁赢，而在Vox进不进内阁",
-  "zh_summary": "费霍大概率成为首相，但他过不了176席，离不开Vox。真正的悬念是：阿瓦斯卡尔的人会不会第一次坐进西班牙内阁。",
-  "en_title": "Spain's 29 November Election: The Question Isn't Who Wins, It's Whether Vox Joins the Cabinet",
-  "en_summary": "Feijóo will most likely become prime minister, but he cannot reach 176 seats without Vox. The real question is whether Abascal's party sits in a Spanish cabinet for the first time."
- },
- "ecb-succession-2026": {
-  "zh_title": "谁接拉加德？加息周期里的欧央行换帅",
-  "zh_summary": "德科斯大概率接班，但真正被交易的是三个位子。新行长上任时面对的，是一个通胀两倍于目标、增长只靠爱尔兰撑场面的欧元区。",
-  "en_title": "Who Follows Lagarde? Changing the ECB's Guard in a Hiking Cycle",
-  "en_summary": "Hernández de Cos will most likely get the job, but three seats are being traded, not one. The new president inherits inflation at twice target and growth propped up by Ireland."
- },
- "anthropic-mythos-5-2-rsi": {
-  "zh_title": "Anthropic 一周三连：降价、加速、还有一道 18 年的数学题",
-  "zh_summary": "AI 还没有在“自己训练自己”，但它已经在帮人造下一代 AI，而且帮得越来越多。与此同时，价格战让 token 用得更多、钱却没多赚。",
-  "en_title": "Anthropic's Big Week: Price Cuts, a Faster Lab, and an 18-Year-Old Math Problem",
-  "en_summary": "AI isn't training itself yet, but it is helping people build the next AI, and helping more every month. Meanwhile a price war means more tokens, not more revenue."
- },
- "kerch-bridge-war-outlook-2026-11": {
-  "zh_title": "桥断之后：俄乌战局与欧美后台博弈",
-  "zh_summary": "断桥是乌克兰在谈判前给普京的一记重拳，但没有改变消耗战的基本面。真正的停火窗口，最早要到2027年下半年。",
-  "en_title": "After the Bridge: The Russia-Ukraine War and the Great-Power Game Behind It",
-  "en_summary": "The bridge strike was a heavy blow before the talks, but it did not change the logic of a war of attrition. The real ceasefire window opens in the second half of 2027 at the earliest."
- }
+  "europe-autumn-2026": {
+    "zh_title": "躁动的秋天：2026年欧洲政治形势与经济走向",
+    "zh_summary": "示威潮、选举周期、能源冲击与美国中期选举，正在同时塑造欧洲的下一步。",
+    "en_title": "A Restless Autumn: Europe's Politics and Economy in 2026",
+    "en_summary": "Protests, an election cycle, an energy shock and the US midterms are shaping Europe's next steps at the same time."
+  },
+  "us-midterms-europe-2026": {
+    "zh_title": "蓝色浪潮之后：美国中期选举结果与欧洲经济的下一步",
+    "zh_summary": "美国国会易手、欧元区通胀破4%，欧洲面对的是一个更受牵制的国会和一个手握行政权的总统。",
+    "en_title": "After the Blue Wave: The US Midterm Results and What Comes Next for Europe's Economy",
+    "en_summary": "Congress has changed hands and eurozone inflation has passed 4%. Europe now faces a more constrained Congress and a president who keeps his executive power."
+  },
+  "hormuz-after-midterms-2026": {
+    "zh_title": "期限，而非开关：中期选举之后的霍尔木兹海峡",
+    "zh_summary": "选举改变的是战争的期限，而不是特朗普手里的开关。未来两个月反而是风险最高的窗口。",
+    "en_title": "A Deadline, Not a Switch: The Strait of Hormuz After the Midterms",
+    "en_summary": "The election changed the war's deadline, not Trump's switch. The next two months may be the riskiest window for the Strait of Hormuz."
+  },
+  "cloud-notes-1-digital-home": {
+    "zh_title": "云上折腾记（一）：一个域名，撑起一个小小的数字家园",
+    "zh_summary": "从买下一个域名开始，邮箱、博客、播客和自动更新的数据，一样样搬了进来。",
+    "en_title": "Cloud Tinkering (1): One Domain, One Small Digital Home",
+    "en_summary": "It started with buying a domain. Then the mailbox, the blog, the podcast and the self-updating data moved in, one by one."
+  },
+  "cloud-notes-2-cloud-computer": {
+    "zh_title": "云上折腾记（二）：一台云端电脑，和几台爱睡觉的服务器",
+    "zh_summary": "手机是遥控器，电脑在云上。免费机器很慷慨，但它们会睡觉，也有规矩。",
+    "en_title": "Cloud Tinkering (2): A Computer in the Cloud, and a Few Servers That Love to Sleep",
+    "en_summary": "The phone is the remote; the computer is in the cloud. Free machines are generous, but they sleep, and they have rules."
+  },
+  "cloud-notes-3-ai-home": {
+    "zh_title": "云上折腾记（三）：给 AI 安个家，再给它一双手",
+    "zh_summary": "AI 有了家，就能随叫随到；有了工具，才能真正替你做事。",
+    "en_title": "Cloud Tinkering (3): A Home for an AI, Then a Pair of Hands",
+    "en_summary": "With a home, an AI is there whenever you call. With tools, it can actually get things done."
+  },
+  "israel-far-right-2026": {
+    "zh_title": "以色列极右翼时代即将结束？",
+    "zh_summary": "本-格维尔和斯莫特里奇大概率会离开政府，但以色列的右倾不会跟着离开。附带概率的预测，一年后可对账。",
+    "en_title": "Is Israel's Far-Right Era About to End?",
+    "en_summary": "Ben-Gvir and Smotrich will most likely leave government, but Israel's rightward shift will not leave with them. Forecasts with probabilities, to check in a year."
+  },
+  "time-order-ai-chat": {
+    "zh_title": "我和 AI 聊了一下午：时间到底存不存在",
+    "zh_summary": "读罗韦利《时间的秩序》时和 AI 的一场对话：宇宙对讲机、粗粒化、上帝视角和神盾局的时间流。",
+    "en_title": "An Afternoon Talking With an AI: Does Time Really Exist?",
+    "en_summary": "A conversation with an AI while reading Rovelli's The Order of Time: a cosmic walkie-talkie, coarse-graining, a God's-eye view and the S.H.I.E.L.D. time stream."
+  },
+  "axial-age-1-four-questions": {
+    "zh_title": "轴心时代随笔（一）：同一时代，四种问题",
+    "zh_summary": "地理提供了舞台，贸易和辩论才是演员。",
+    "en_title": "Axial Age Essays (I): One Age, Four Questions",
+    "en_summary": "Geography built the stage, but trade and debate were the actors."
+  },
+  "axial-age-2-suffering-calm": {
+    "zh_title": "轴心时代随笔（二）：苦、轮回，与海边的平静",
+    "zh_summary": "要分清“不再受苦”和“一直快乐”。执着于永远快乐，仍然是渴爱。",
+    "en_title": "Axial Age Essays (II): Suffering, Samsara, and Calm by the Sea",
+    "en_summary": "\"No longer suffering\" and \"always being happy\" are different things. Clinging to eternal happiness is still craving."
+  },
+  "axial-age-3-nile-scales": {
+    "zh_title": "轴心时代随笔（三）：尼罗河与天平",
+    "zh_summary": "天平上称心脏，洪水后量土地，是同一个逻辑：用客观标准对抗混乱。",
+    "en_title": "Axial Age Essays (III): The Nile and the Scales",
+    "en_summary": "Weighing a heart and measuring fields after a flood follow one logic: hold chaos at bay with an objective standard."
+  },
+  "axial-age-4-alexander": {
+    "zh_title": "轴心时代随笔（四）：从宇宙到个人，以及亚历山大的逻辑",
+    "zh_summary": "宏大的宇宙理论退到后面，走到前面的是一份份“生存指南”。",
+    "en_title": "Axial Age Essays (IV): From the Cosmos to the Self, and the Logic of Alexander",
+    "en_summary": "Grand theories of the cosmos retreated, and one survival guide after another came to the fore."
+  },
+  "transatlantic-intentions-2026-11": {
+    "zh_title": "各打各的算盘：欧美政经的意图与下一步",
+    "zh_summary": "央行在照着剧本走，真正的变数在两份预算上：欧盟的七年预算和法国的年度预算，都会在12月17日前后到关口。",
+    "en_title": "Everyone Has an Angle: Intentions and Next Moves in Transatlantic Politics and Economics",
+    "en_summary": "The central banks are following the script. The real uncertainty lies in two budgets, the EU's seven-year budget and France's annual one, and both hit their deadlines around December 17."
+  },
+  "spain-election-2026": {
+    "zh_title": "西班牙11·29大选前瞻：悬念不在谁赢，而在Vox进不进内阁",
+    "zh_summary": "费霍大概率成为首相，但他过不了176席，离不开Vox。真正的悬念是：阿瓦斯卡尔的人会不会第一次坐进西班牙内阁。",
+    "en_title": "Spain's 29 November Election: The Question Isn't Who Wins, It's Whether Vox Joins the Cabinet",
+    "en_summary": "Feijóo will most likely become prime minister, but he cannot reach 176 seats without Vox. The real question is whether Abascal's party sits in a Spanish cabinet for the first time."
+  },
+  "ecb-succession-2026": {
+    "zh_title": "谁接拉加德？加息周期里的欧央行换帅",
+    "zh_summary": "德科斯大概率接班，但真正被交易的是三个位子。新行长上任时面对的，是一个通胀两倍于目标、增长只靠爱尔兰撑场面的欧元区。",
+    "en_title": "Who Follows Lagarde? Changing the ECB's Guard in a Hiking Cycle",
+    "en_summary": "Hernández de Cos will most likely get the job, but three seats are being traded, not one. The new president inherits inflation at twice target and growth propped up by Ireland."
+  },
+  "anthropic-mythos-5-2-rsi": {
+    "zh_title": "Anthropic 一周三连：降价、加速、还有一道 18 年的数学题",
+    "zh_summary": "AI 还没有在“自己训练自己”，但它已经在帮人造下一代 AI，而且帮得越来越多。与此同时，价格战让 token 用得更多、钱却没多赚。",
+    "en_title": "Anthropic's Big Week: Price Cuts, a Faster Lab, and an 18-Year-Old Math Problem",
+    "en_summary": "AI isn't training itself yet, but it is helping people build the next AI, and helping more every month. Meanwhile a price war means more tokens, not more revenue."
+  },
+  "kerch-bridge-war-outlook-2026-11": {
+    "zh_title": "桥断之后：俄乌战局与欧美后台博弈",
+    "zh_summary": "断桥是乌克兰在谈判前给普京的一记重拳，但没有改变消耗战的基本面。真正的停火窗口，最早要到2027年下半年。",
+    "en_title": "After the Bridge: The Russia-Ukraine War and the Great-Power Game Behind It",
+    "en_summary": "The bridge strike was a heavy blow before the talks, but it did not change the logic of a war of attrition. The real ceasefire window opens in the second half of 2027 at the earliest."
+  },
+  "time-backwards-one-femtosecond": {
+    "zh_title": "时间能倒着走多远：答案是一飞秒",
+    "zh_summary": "量子时间平移机能把过程倒回多久？最简单的模型里只有约一飞秒，挡路的是环境的记性。",
+    "en_title": "How Far Can Time Run Backwards? About One Femtosecond",
+    "en_summary": "How far can a quantum time-translation machine turn a process back? In the simplest model, about a femtosecond, stopped by the environment's memory."
+  }
 }
