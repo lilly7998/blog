@@ -4,7 +4,7 @@ date: 2026-11-20T10:00:00+08:00
 draft: false
 description: "Servers, dev environments, app hosting, databases, AI models, networking and email: six kinds of cloud resources with free tiers."
 summary: "Before you give your agents a home, build a site or run a model, check these free-tier cloud resources."
-categories: ["Cloud Picks for AI Geeks"]
+categories: ["AI Tinkering Notes"]
 tags: ["Free cloud", "VPS", "PaaS", "AI", "Agents"]
 ---
 

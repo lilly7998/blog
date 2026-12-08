@@ -4,7 +4,7 @@ date: 2026-11-20T10:00:00+08:00
 draft: false
 description: "主机、开发环境、应用托管、数据库、AI 模型、组网邮箱，六类带免费层的云资源一览。"
 summary: "想给智能体安家、搭网站、跑模型，先看看这些带免费层的云资源。"
-categories: ["Ai极客喜欢的云计算资源"]
+categories: ["AI折腾笔记"]
 tags: ["免费云服务", "VPS", "PaaS", "AI", "智能体"]
 ---
 

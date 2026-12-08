@@ -4,7 +4,7 @@ date: 2026-11-20T10:30:00+08:00
 draft: false
 description: "38 个带免费层的云资源，一张表看名称、网址和免费额度。"
 summary: "38 个带免费层的云资源，一张表看全。"
-categories: ["Ai极客喜欢的云计算资源"]
+categories: ["AI折腾笔记"]
 tags: ["免费云服务", "速查表"]
 ---
 
