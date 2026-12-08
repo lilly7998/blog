@@ -137,3 +137,41 @@ Turnout in July 2023 was 70.4%, in the middle of summer. Sigma Dos estimates 76.
 **Images**: cover shows the Congress of Deputies in Madrid (photo by Vickybol, CC BY-SA 3.0, via Wikimedia Commons); the polling chart is our own.
 
 *This is personal reasoning based on public reporting, and the probabilities are subjective. Come back on 30 November and again in January to check them.*
+
+---
+
+## Scorecard (updated 8 December 2026)
+
+After the 29 November vote and the overseas ballots counted on 4 December, the Interior Ministry's results are: **PP 132 seats (32.53%), PSOE 117 (28.87%), Vox 52 (16.10%)**. Frente Amplio won 10 and Podemos is out. PP and Vox have 184 seats, 186 with the PP's Navarrese partner UPN, comfortably above 176. Turnout was 79.52%, the highest since 1982.
+
+The CIS was wrong. The mainstream polls got the direction right, but all of them overestimated Vox.
+
+| Forecast | My probability | Outcome |
+|---|---|---|
+| PP is the largest party | 88% | ✅ Right |
+| PP lands at 120–134 seats | 55% | ✅ Right (132) |
+| PP + Vox reach 176 | 80% | ✅ Right (184) |
+| PP + Vox reach 190 | 45% | ❌ Fell short |
+| Vox wins at least 60 seats | 65% | ❌ Wrong (52) |
+| Vox above 20% of the vote | 35% | ❌ Fell short (16.1%), as I expected |
+| PSOE wins at least 110 seats | 40% | ✅ Happened (117); I leaned against it |
+| PSOE wins at least 100 seats | 85% | ✅ Right |
+| Frente Amplio below 15 seats | 75% | ✅ Right (10) |
+| Podemos wins one seat or none | 85% | ✅ Right (0) |
+| Turnout above 70.4% | 65% | ✅ Right |
+| Turnout 75% or higher | 25% | ✅ Happened (79.52%); I underestimated it |
+| If out of power, Sánchez quits as party leader by end of June 2027 | 50% | ✅ Happened, the day after the vote |
+
+Across the 13 calls that can be checked, my Brier score is 0.185 (lower is better; guessing 50-50 on everything scores 0.25). Better than chance, but not pretty.
+
+**Where I went wrong**
+
+1. **Vox.** My "most confident call" was that Vox would come close to doubling its seats. It went from 33 to 52, up almost 60%, not double. The polls overestimated Vox by about three points all the way through, and I followed them.
+2. **Turnout.** I discounted self-reported intentions to vote, and real turnout came in above even the most optimistic poll. High turnout did not save the PSOE, because both sides mobilised.
+3. **Sánchez.** I called him a comeback politician and gave this 50%. He resigned as party leader the next day and gave up his seat in parliament.
+
+**Still open**
+
+Who becomes prime minister, and whether Vox enters the cabinet, can only be checked in January 2027. The PP and Vox have started talks and want a governing programme agreed before the new parliament opens on 23 December; ministries have not been discussed yet. Feijóo himself says an investiture vote before Epiphany (6 January) will be difficult. Going by the election-night signal (Vox below 65 seats, the PP just above 130), a coalition and outside support still look about even. I will come back at the end of January to fill in the last line.
+
+*Results sources: Spanish Interior Ministry provisional count (compiled by Votuo and Demócrata, including the 4 December overseas vote); El País, El Mundo and EFE on Sánchez's resignation (30 November); Demócrata and Spain in English on the PP–Vox talks (4–6 December).*
