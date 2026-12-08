@@ -106,5 +106,11 @@
     "zh_summary": "量子时间平移机能把过程倒回多久？最简单的模型里只有约一飞秒，挡路的是环境的记性。",
     "en_title": "How Far Can Time Run Backwards? About One Femtosecond",
     "en_summary": "How far can a quantum time-translation machine turn a process back? In the simplest model, about a femtosecond, stopped by the environment's memory."
+  },
+  "fields-particles-1-four-forces": {
+    "zh_title": "宇宙只有四种力？和 AI 聊场与粒子（上）",
+    "zh_summary": "弦理论、四种基本力和它们的场、杨–米尔斯、原子弹炸开的是不是夸克，以及让粒子变身的弱力。",
+    "en_title": "Only Four Forces in the Universe? Talking Fields and Particles With an AI (Part 1)",
+    "en_summary": "String theory, the four fundamental forces and their fields, Yang–Mills, whether an atomic bomb splits quarks, and the weak force that changes particles."
   }
 }

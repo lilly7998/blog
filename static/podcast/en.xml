@@ -15,11 +15,22 @@
   <itunes:type>episodic</itunes:type>
   <copyright>© 2026 Andy</copyright>
   <item>
+   <title>Only Four Forces in the Universe? Talking Fields and Particles With an AI (Part 1)</title>
+   <description>String theory, the four fundamental forces and their fields, Yang–Mills, whether an atomic bomb splits quarks, and the weak force that changes particles. https://wyz.name/posts/fields-particles-1-four-forces/</description>
+   <link>https://wyz.name/posts/fields-particles-1-four-forces/</link>
+   <guid isPermaLink="false">wyz-fields-particles-1-four-forces-en</guid>
+   <pubDate>Tue, 08 Dec 2026 11:05:00 +0800</pubDate>
+   <enclosure url="https://wyz.name/posts/fields-particles-1-four-forces/audio-en.mp3" length="2864108" type="audio/mpeg"/>
+   <itunes:duration>477</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>How Far Can Time Run Backwards? About One Femtosecond</title>
    <description>How far can a quantum time-translation machine turn a process back? In the simplest model, about a femtosecond, stopped by the environment&#x27;s memory. https://wyz.name/posts/time-backwards-one-femtosecond/</description>
    <link>https://wyz.name/posts/time-backwards-one-femtosecond/</link>
    <guid isPermaLink="false">wyz-time-backwards-one-femtosecond-en</guid>
-   <pubDate>Tue, 08 Dec 2026 11:10:00 +0800</pubDate>
+   <pubDate>Tue, 08 Dec 2026 10:50:00 +0800</pubDate>
    <enclosure url="https://wyz.name/posts/time-backwards-one-femtosecond/audio-en.mp3" length="1874108" type="audio/mpeg"/>
    <itunes:duration>312</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
