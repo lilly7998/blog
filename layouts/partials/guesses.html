@@ -5,8 +5,9 @@
       <div class="gs-title"><span class="gs-dot"></span>{{ if $zh }}我猜{{ else }}My Guesses{{ end }}</div>
       <div class="gs-sub">{{ if $zh }}公开下注，到期对账{{ else }}Public calls, checked when they expire{{ end }}</div>
     </div>
-    <div class="gs-score"></div>
+    <button type="button" class="gs-score" hidden></button>
   </div>
+  <div class="gs-mode"></div>
   <div class="gs-row gs-th">
     <div>{{ if $zh }}猜测内容{{ else }}Call{{ end }}</div>
     <div>{{ if $zh }}概率{{ else }}Odds{{ end }}</div>
@@ -26,7 +27,15 @@
 .gs-dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--c1);box-shadow:0 0 10px var(--c1);animation:gsp 2s infinite}
 @keyframes gsp{50%{opacity:.35}}
 .gs-sub{font-size:.75rem;opacity:.6;margin-top:.15rem}
-.gs-score{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;opacity:.85;white-space:nowrap}
+.gs-score{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;white-space:nowrap;cursor:pointer;color:inherit;
+ padding:.3rem .7rem;border-radius:999px;border:1px solid rgba(16,185,129,.55);background:rgba(16,185,129,.1);box-shadow:0 0 12px -4px var(--ok);transition:.2s}
+.gs-score b{color:var(--ok);font-weight:800}.gs-score:hover{background:rgba(16,185,129,.2)}
+.gs-score.on{background:var(--ok);color:#06281e;border-color:var(--ok)}.gs-score.on b{color:#06281e}
+.gs-mode{font-size:.75rem;color:var(--ok);margin:-.3rem 0 .5rem;display:none}.gs.gs-hits .gs-mode{display:block}
+.gs.gs-hits .gs-old .gs-dim{opacity:1;filter:none}
+.gs.gs-hits .gs-row.gs-hit{background:linear-gradient(90deg,rgba(16,185,129,.14),transparent);border-left:3px solid var(--ok);padding-left:.6rem;border-radius:.4rem}
+.gs.gs-hits .gs-row.gs-hit .c-t{font-weight:700}
+.gs.gs-hits .gs-row.gs-miss{border-left:3px solid var(--bad);padding-left:.6rem}
 .gs-row{display:grid;grid-template-columns:minmax(0,1fr) 9rem 6.2rem 3rem 6.2rem;gap:.8rem;align-items:center;padding:.65rem .2rem;
  border-top:1px solid rgba(127,127,127,.15);font-size:.9rem}
 .gs-th{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;opacity:.5;border-top:0;padding-top:0}
@@ -65,22 +74,30 @@
   G.forEach(function(g){g.old=g.until<today;var r=g.result;g.result=(r===true||r==='对'||r==='true')?true:(r===false||r==='错'||r==='false')?false:null});
   G.sort(function(a,b){if(a.old!==b.old)return a.old?1:-1;if(a.until!==b.until)return (a.until<b.until?-1:1)*(a.old?-1:1);return a.added<b.added?1:a.added>b.added?-1:0});
   var done=G.filter(function(g){return g.old&&(g.result===true||g.result===false)}),hit=done.filter(function(g){return g.result===true}).length;
-  if(done.length)root.querySelector('.gs-score').textContent=T.hit+' '+hit+'/'+done.length;
+  var sc=root.querySelector('.gs-score'),body=root.querySelector('.gs-body'),more=root.querySelector('.gs-more'),mode=root.querySelector('.gs-mode'),hits=false;
+  if(done.length){sc.hidden=false;sc.innerHTML=(ZH?'已应验 ':'Hits ')+'<b>'+hit+'/'+done.length+'</b> '+(ZH?'›':'›');
+    sc.title=ZH?'点开查看已应验的预测':'Show resolved calls';
+    sc.addEventListener('click',function(){hits=!hits;render()});}
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
-  root.querySelector('.gs-body').innerHTML=G.map(function(g){
+  function row(g){
     var r='';if(g.old){r=g.result===true?'<span class="gs-ok">✓</span>':g.result===false?'<span class="gs-bad">✗</span>':'<span class="gs-wait">'+T.wait+'</span>'}
-    return '<div class="gs-row'+(g.old?' gs-old':'')+'">'+
+    var k=g.old&&g.result===true?' gs-hit':g.old&&g.result===false?' gs-miss':'';
+    return '<div class="gs-row'+(g.old?' gs-old':'')+k+'">'+
       '<div class="c-t gs-dim">'+esc(ZH?g.zh:g.en)+'</div>'+
       '<div class="c-p gs-p gs-dim"><span class="gs-bar"><i style="width:'+(+g.p||0)+'%"></i></span><span class="gs-mono">'+esc(g.p)+'%</span>'+(g.p0!=null&&g.p0!==''?'<span class="gs-was">'+T.was+esc(g.p0)+'%</span>':'')+'</div>'+
       '<div class="c-u gs-mono gs-dim">'+esc(g.until)+'</div>'+
       '<div class="c-r gs-res">'+r+'</div>'+
       '<div class="c-a gs-mono gs-dim">'+esc(g.added)+(g.updated?'<div class="gs-upd">'+T.upd+esc(g.updated.slice(5))+'</div>':'')+'</div>'+
       '<div class="c-m gs-mono gs-dim">'+T.until+esc(g.until)+' · '+T.made+esc(g.added)+(g.updated?' · '+T.upd+esc(g.updated):'')+'</div>'+
-    '</div>'}).join('');
-  var body=root.querySelector('.gs-body'),more=root.querySelector('.gs-more');
-  function upd(){var sc=body.scrollHeight>body.clientHeight+2,end=body.scrollTop+body.clientHeight>=body.scrollHeight-4;
-    body.classList.toggle('gs-fade',sc&&!end);
-    more.textContent=sc?(ZH?'共 '+G.length+' 条 · '+(end?'已到底':'上下滑动查看更多 ↕'):G.length+' calls · '+(end?'end of list':'scroll for more ↕')):'';}
-  body.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+    '</div>'}
+  function render(){
+    var L=hits?done.slice().sort(function(a,b){return a.result===b.result?(a.until<b.until?1:-1):(a.result?-1:1)}):G;
+    root.classList.toggle('gs-hits',hits);sc.classList.toggle('on',hits);
+    mode.textContent=hits?(ZH?'只看已揭晓的 '+done.length+' 条：绿色为应验，红色为落空。再点一次返回全部。':'Showing '+done.length+' resolved calls: green hit, red missed. Tap again for all.'):'';
+    body.innerHTML=L.map(row).join('');body.scrollTop=0;upd();}
+  function upd(){var n=hits?done.length:G.length,sc2=body.scrollHeight>body.clientHeight+2,end=body.scrollTop+body.clientHeight>=body.scrollHeight-4;
+    body.classList.toggle('gs-fade',sc2&&!end);
+    more.textContent=sc2?(ZH?'共 '+n+' 条 · '+(end?'已到底':'上下滑动查看更多 ↕'):n+' calls · '+(end?'end of list':'scroll for more ↕')):'';}
+  body.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);render();
 })();
 </script>
