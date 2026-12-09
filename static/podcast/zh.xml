@@ -15,11 +15,22 @@
   <itunes:type>episodic</itunes:type>
   <copyright>© 2026 Andy</copyright>
   <item>
+   <title>万物都是场的涟漪？和 AI 聊场与粒子（下）</title>
+   <description>穿过地球的幽灵粒子中微子、太阳核心的实时消息、每种粒子都有自己的场，以及这么多场为什么挤得下。 https://wyz.name/posts/fields-particles-2-neutrinos/</description>
+   <link>https://wyz.name/posts/fields-particles-2-neutrinos/</link>
+   <guid isPermaLink="false">wyz-fields-particles-2-neutrinos-zh</guid>
+   <pubDate>Wed, 09 Dec 2026 11:30:00 +0800</pubDate>
+   <enclosure url="https://wyz.name/posts/fields-particles-2-neutrinos/audio-zh.mp3" length="2511936" type="audio/mpeg"/>
+   <itunes:duration>418</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>宇宙只有四种力？和 AI 聊场与粒子（上）</title>
    <description>弦理论、四种基本力和它们的场、杨–米尔斯、原子弹炸开的是不是夸克，以及让粒子变身的弱力。 https://wyz.name/posts/fields-particles-1-four-forces/</description>
    <link>https://wyz.name/posts/fields-particles-1-four-forces/</link>
    <guid isPermaLink="false">wyz-fields-particles-1-four-forces-zh</guid>
-   <pubDate>Tue, 08 Dec 2026 11:05:00 +0800</pubDate>
+   <pubDate>Tue, 08 Dec 2026 11:00:00 +0800</pubDate>
    <enclosure url="https://wyz.name/posts/fields-particles-1-four-forces/audio-zh.mp3" length="2714492" type="audio/mpeg"/>
    <itunes:duration>452</itunes:duration>
    <itunes:explicit>false</itunes:explicit>

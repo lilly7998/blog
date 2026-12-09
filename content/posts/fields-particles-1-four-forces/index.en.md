@@ -82,6 +82,8 @@ The weak force also does something you enjoy every day: it makes the Sun shine. 
 
 And every one of these "changes" gives off a particularly strange particle: the neutrino. It's the star of the next part.
 
+→ Part 2: [Is Everything a Ripple in a Field? Talking Fields and Particles With an AI (Part 2)](/en/posts/fields-particles-2-neutrinos/)
+
 ## Sources
 
 - CERN, "The Standard Model" (home.cern): the four fundamental forces, their carrier particles, and the Standard Model not yet including gravity.

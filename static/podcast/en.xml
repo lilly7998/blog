@@ -15,11 +15,22 @@
   <itunes:type>episodic</itunes:type>
   <copyright>© 2026 Andy</copyright>
   <item>
+   <title>Is Everything a Ripple in a Field? Talking Fields and Particles With an AI (Part 2)</title>
+   <description>The ghostly neutrino, live news from the Sun&#x27;s core, why every particle has its own field, and how so many fields fit in one space. https://wyz.name/posts/fields-particles-2-neutrinos/</description>
+   <link>https://wyz.name/posts/fields-particles-2-neutrinos/</link>
+   <guid isPermaLink="false">wyz-fields-particles-2-neutrinos-en</guid>
+   <pubDate>Wed, 09 Dec 2026 11:30:00 +0800</pubDate>
+   <enclosure url="https://wyz.name/posts/fields-particles-2-neutrinos/audio-en.mp3" length="2574144" type="audio/mpeg"/>
+   <itunes:duration>429</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>Only Four Forces in the Universe? Talking Fields and Particles With an AI (Part 1)</title>
    <description>String theory, the four fundamental forces and their fields, Yang–Mills, whether an atomic bomb splits quarks, and the weak force that changes particles. https://wyz.name/posts/fields-particles-1-four-forces/</description>
    <link>https://wyz.name/posts/fields-particles-1-four-forces/</link>
    <guid isPermaLink="false">wyz-fields-particles-1-four-forces-en</guid>
-   <pubDate>Tue, 08 Dec 2026 11:05:00 +0800</pubDate>
+   <pubDate>Tue, 08 Dec 2026 11:00:00 +0800</pubDate>
    <enclosure url="https://wyz.name/posts/fields-particles-1-four-forces/audio-en.mp3" length="2864108" type="audio/mpeg"/>
    <itunes:duration>477</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
