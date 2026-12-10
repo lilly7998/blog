@@ -11,11 +11,11 @@
   result: 对
 - zh: "欧央行 12 月 17 日加息 25 个基点，存款利率升至 2.75%"
   en: "ECB hikes 25 bp on Dec 17, deposit rate to 2.75%"
-  p: 90
-  p0: 85
+  p: 92
+  p0: 90
   until: "2026-12-17"
   added: "2026-11-12"
-  updated: "2026-11-17"
+  updated: "2026-12-10"
   result:
 - zh: "11 月 26–27 日欧盟峰会不能就 2028–34 长期预算达成协议"
   en: "No deal on the EU's 2028–34 budget at the Nov 26–27 summit"
@@ -96,4 +96,22 @@
   p: 35
   until: "2027-06-30"
   added: "2026-11-17"
+  result:
+- zh: "勒庞当选法国总统"
+  en: "Marine Le Pen elected President of France"
+  p: 55
+  until: "2027-05-02"
+  added: "2026-12-10"
+  result:
+- zh: "梅洛尼在 2027 年大选后连任意大利总理"
+  en: "Meloni stays Italy's prime minister after the 2027 election"
+  p: 40
+  until: "2028-01-31"
+  added: "2026-12-10"
+  result:
+- zh: "2027 年欧洲对乌克兰军援总额低于 2026 年"
+  en: "European military aid to Ukraine lower in 2027 than in 2026"
+  p: 55
+  until: "2027-12-31"
+  added: "2026-12-10"
   result:
