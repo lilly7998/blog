@@ -68,6 +68,9 @@ tags: ["中微子", "量子场论", "标准模型", "太阳中微子", "泡利�
 
 这个问题，留给下一篇。
 
+
+**下一篇**：[地图的边缘：和 AI 聊能量、时空、暗宇宙与隐藏的维度](/posts/map-edge-energy-spacetime-dark-universe/)
+
 ## 来源
 
 - CERN，《The Standard Model》（home.cern）：三代轻子与三种中微子、中微子不带电且质量极小、四种力与传递粒子。

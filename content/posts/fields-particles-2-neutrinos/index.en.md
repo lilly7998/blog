@@ -68,6 +68,9 @@ So what is energy?
 
 That question is for the next part.
 
+
+**Next**: [The Edge of the Map: Talking Energy, Spacetime, the Dark Universe and Hidden Dimensions With an AI](/en/posts/map-edge-energy-spacetime-dark-universe/)
+
 ## Sources
 
 - CERN, "The Standard Model" (home.cern): the three generations of leptons and three kinds of neutrinos, neutrinos being neutral with a tiny mass, the four forces and their carrier particles.
