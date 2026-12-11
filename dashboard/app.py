@@ -167,7 +167,7 @@ def load():
 
 app = FastAPI(docs_url=None, redoc_url=None)
 # The blog homepage (wyz.name) reads /api/data for its data strip.
-app.add_middleware(CORSMiddleware, allow_origins=["https://wyz.name", "https://www.wyz.name", "http://localhost:1313"], allow_methods=["GET"])
+app.add_middleware(CORSMiddleware, allow_origins=["https://wyz.name", "https://www.wyz.name", "https://j1.godenbean.qzz.io", "http://localhost:1313"], allow_methods=["GET"])
 app.mount("/static", StaticFiles(directory=os.path.join(HERE, "static")), name="static")
 
 
