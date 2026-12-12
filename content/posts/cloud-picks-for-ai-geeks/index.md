@@ -28,7 +28,9 @@ tags: ["免费云服务", "VPS", "PaaS", "AI", "智能体"]
 
 {{< pick name="weeny.cloud" url="https://weeny.cloud" mark="wait" >}}面向 AI 智能体的轻量 VPS，免费名额要排队候补。{{< /pick >}}
 
-{{< pick name="Altare" url="https://altare.gg" mark="wait" >}}每个团队永久免费 6 GB 内存、1.5 核、10 GB 硬盘，可拆成最多 4 台，含可 root SSH 的 Linux 沙盒；不承诺在线率。{{< /pick >}}
+{{< pick name="Altare" url="https://altare.gg" mark="own" >}}美国 Relic 公司的“永久免费”云，新团队一个 4 GB 内存、1.25 核的共享资源池，含可 root SSH 的 Debian 沙盒，不休眠；开通前要装手机 App 验证，额度可能随时调整，条款禁止跑代理。{{< /pick >}}
+
+{{< pick name="Hoody" url="https://hoody.com" mark="own" >}}免卡、无到期的免费云电脑：2 核、3 GB 内存、20 GB 盘，最多 3 台共享，带宽 10 Mbit/s 不限流量；名额看库存，满一年后官方可能审查收回（提前 30 天通知）。{{< /pick >}}
 
 
 ## 开发环境与笔记本
@@ -61,6 +63,8 @@ tags: ["免费云服务", "VPS", "PaaS", "AI", "智能体"]
 {{< pick name="blitz.cloud" url="https://blitz.cloud" mark="own" >}}德国的欧盟 PaaS，免费 5 个应用加一个托管数据库，闲置 15 分钟休眠；条款禁止跑代理。{{< /pick >}}
 
 {{< pick name="Cloady" url="https://cloady.com" mark="own" >}}NeptoLab 的应用托管平台，GitHub、Docker 镜像或模板一键部署，自带 MCP。德国、美东、美西三区永久免费 0.5 核、1 GB 内存、5 GB 盘，每月 10 GB 流量和 4 个 CPU 小时，闲置 7 天暂停；其他区只有一个月试用。{{< /pick >}}
+
+{{< pick name="alwaysdata" url="https://www.alwaysdata.com" mark="own" >}}法国老牌托管商，终身免费 1 GB 盘、256 MB 内存、1/4 核，可跑 PHP、Python、Node 和数据库；限个人非营利、网站只能用 alwaysdata.net 地址、不能跑常驻服务。首年每 120 天得登录一次后台，否则停用，30 天后删号。{{< /pick >}}
 
 {{< pick name="Hugging Face Spaces" url="https://huggingface.co/spaces" mark="" >}}一键部署 Gradio、Streamlit 或 Docker 演示，免费 CPU 实例，AI 圈展示作品的标配。{{< /pick >}}
 
@@ -107,6 +111,6 @@ tags: ["免费云服务", "VPS", "PaaS", "AI", "智能体"]
 
 ---
 
-**说明**：免费额度和规则随时可能调整，以各家官网为准（整理于 2026 年 11 月 20 日）。很多平台的条款禁止用免费机跑代理或挖矿，违规容易被封号。
+**说明**：免费额度和规则随时可能调整，以各家官网为准（整理于 2026 年 11 月 20 日，12 月 12 日更新）。很多平台的条款禁止用免费机跑代理或挖矿，违规容易被封号。
 
 **图片**：AI 生成插图。

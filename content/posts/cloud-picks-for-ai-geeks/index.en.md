@@ -28,7 +28,9 @@ You don't need to spend money to give your AI agents a home, put up a small site
 
 {{< pick name="weeny.cloud" url="https://weeny.cloud" mark="wait" >}}Lightweight VPS built for AI agents; free slots come through a waitlist.{{< /pick >}}
 
-{{< pick name="Altare" url="https://altare.gg" mark="wait" >}}Every team gets an always-free pool of 6 GB RAM, 1.5 cores and 10 GB disk, split across up to 4 servers, including Linux sandboxes with root SSH; no uptime guarantee.{{< /pick >}}
+{{< pick name="Altare" url="https://altare.gg" mark="own" >}}An "always free" cloud from Relic Inc: new teams get a shared 4 GB RAM, 1.25-core pool, including a Debian sandbox with root SSH that never sleeps. You must verify with the phone app first; quotas can change at any time, and the terms ban proxies.{{< /pick >}}
+
+{{< pick name="Hoody" url="https://hoody.com" mark="own" >}}Free cloud computers with no card and no expiry: 2 cores, 3 GB RAM and 20 GB disk shared by up to 3 machines, 10 Mbit/s with no traffic cap. Slots depend on capacity, and free machines may be reviewed and reclaimed after a year (30 days notice).{{< /pick >}}
 
 
 ## Dev environments and notebooks
@@ -61,6 +63,8 @@ You don't need to spend money to give your AI agents a home, put up a small site
 {{< pick name="blitz.cloud" url="https://blitz.cloud" mark="own" >}}An EU PaaS from Germany: five free apps plus a managed database, sleeping after 15 idle minutes; its terms forbid proxies.{{< /pick >}}
 
 {{< pick name="Cloady" url="https://cloady.com" mark="own" >}}An app platform from NeptoLab: deploy from GitHub, a Docker image or a template, with an MCP server built in. Germany, US East and US West get an always-free 0.5 vCPU, 1 GB RAM and 5 GB disk, with 10 GB of traffic and 4 CPU-hours a month, paused after 7 idle days; other regions only get a one-month trial.{{< /pick >}}
+
+{{< pick name="alwaysdata" url="https://www.alwaysdata.com" mark="own" >}}A long-running French host with a free-for-life plan: 1 GB disk, 256 MB RAM and a quarter CPU for PHP, Python, Node and databases. Personal non-profit use only, sites on an alwaysdata.net address, no always-on services. In the first year you must log in every 120 days or the account is suspended and deleted 30 days later.{{< /pick >}}
 
 {{< pick name="Hugging Face Spaces" url="https://huggingface.co/spaces" mark="" >}}One-click Gradio, Streamlit or Docker demos on free CPU instances, the standard way to show off AI work.{{< /pick >}}
 
@@ -107,6 +111,6 @@ You don't need to spend money to give your AI agents a home, put up a small site
 
 ---
 
-**Note**: free quotas and rules change often, so check each provider's site (compiled on November 20, 2026). Many platforms ban proxies or mining on free machines, and breaking that rule can get the account suspended.
+**Note**: free quotas and rules change often, so check each provider's site (compiled on November 20, 2026, updated December 12). Many platforms ban proxies or mining on free machines, and breaking that rule can get the account suspended.
 
 **Images**: AI-generated illustrations.
