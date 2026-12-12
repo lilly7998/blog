@@ -24,11 +24,11 @@ You don't need to spend money to give your AI agents a home, put up a small site
 
 {{< pick name="EUserv VS2-free" url="https://www.euserv.com/en/virtual-private-server/root-vserver/v2/vs2-free.php" mark="" >}}A free IPv6-only mini VPS from a long-running German host; tiny and often out of stock, fine for IPv6 experiments and light services.{{< /pick >}}
 
-{{< pick name="Openworld" url="https://openworld.eu.org" mark="own" >}}A community-run free Proxmox VPS in Europe, renewed week by week; often out of stock, so you wait for restocks.{{< /pick >}}
+{{< pick name="Openworld" url="https://openworld.eu.org" mark="wait" >}}A community-run free Proxmox VPS in Europe, renewed week by week; often out of stock, so you wait for restocks.{{< /pick >}}
 
 {{< pick name="weeny.cloud" url="https://weeny.cloud" mark="wait" >}}Lightweight VPS built for AI agents; free slots come through a waitlist.{{< /pick >}}
 
-{{< pick name="Altare" url="https://altare.gg" mark="own" >}}Every team gets an always-free pool of 6 GB RAM, 1.5 cores and 10 GB disk, split across up to 4 servers, including Linux sandboxes with root SSH; no uptime guarantee.{{< /pick >}}
+{{< pick name="Altare" url="https://altare.gg" mark="wait" >}}Every team gets an always-free pool of 6 GB RAM, 1.5 cores and 10 GB disk, split across up to 4 servers, including Linux sandboxes with root SSH; no uptime guarantee.{{< /pick >}}
 
 
 ## Dev environments and notebooks

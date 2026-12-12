@@ -28,7 +28,7 @@
     en: IPv6-only mini VPS; often sold out
   - name: Openworld
     url: https://openworld.eu.org
-    mark: own
+    mark: wait
     zh: 免费 Proxmox VPS，按周续期
     en: Free Proxmox VPS, renewed weekly
   - name: weeny.cloud
@@ -38,9 +38,19 @@
     en: Agent VPS via waitlist
   - name: Altare
     url: https://altare.gg
+    mark: wait
+    zh: 4 GB 内存池 1 台，需手机验证
+    en: 4 GB RAM pool, 1 server; phone app check
+  - name: netcup eos
+    url: https://www.netcup.com/de/netcup-eos-friends-and-family
+    mark: ''
+    zh: 每月 €200 额度，邀请制内测
+    en: €200 credit a month; invite-only beta
+  - name: Nodaroo
+    url: https://nodaroo.com
     mark: own
-    zh: 6 GB 内存池，最多 4 台
-    en: 6 GB RAM pool, up to 4 servers
+    zh: 免费 VPS 或容器，12 月 30 日关停
+    en: Free VPS or container; closing Dec 30
 - zh: 开发环境与笔记本
   en: Dev environments and notebooks
   items:
