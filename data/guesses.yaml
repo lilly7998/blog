@@ -25,19 +25,19 @@
   result: 对
 - zh: "欧盟年底前就 2028–34 长期预算达成协议"
   en: "EU agrees its 2028–34 budget by year-end"
-  p: 15
-  p0: 20
+  p: 2
+  p0: 15
   until: "2026-12-31"
   added: "2026-11-12"
-  updated: "2026-12-08"
+  updated: "2026-12-12"
   result:
 - zh: "450 亿欧元援乌安排年底前凑齐，匈、斯、捷、保四国不参加"
   en: "€45bn for Ukraine in place by year-end without Hungary, Slovakia, Czechia, Bulgaria"
-  p: 55
-  p0: 70
+  p: 3
+  p0: 55
   until: "2026-12-31"
   added: "2026-11-12"
-  updated: "2026-12-08"
+  updated: "2026-12-12"
   result:
 - zh: "德科斯接任欧央行行长（年底前拍板）"
   en: "Hernández de Cos named ECB president by year-end"
@@ -61,13 +61,13 @@
   until: "2027-12-31"
   added: "2026-11-12"
   result:
-- zh: "欧盟领导人 12 月 17–18 日峰会任命新欧央行行长"
-  en: "EU leaders appoint new ECB president at Dec 17–18 summit"
-  p: 95
-  p0: 80
-  until: "2026-12-18"
+- zh: "欧盟领导人 12 月 16 日会议（原 17–18 日峰会）任命新欧央行行长"
+  en: "EU leaders appoint new ECB president at the Dec 16 meeting (was the Dec 17–18 summit)"
+  p: 93
+  p0: 95
+  until: "2026-12-16"
   added: "2026-11-15"
-  updated: "2026-12-08"
+  updated: "2026-12-12"
   result:
 - zh: "欧央行执委会三个空缺中，德、法各得一席"
   en: "Germany and France each get one of the three vacant ECB board seats"
