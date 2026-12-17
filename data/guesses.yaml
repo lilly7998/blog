@@ -46,7 +46,7 @@
   until: "2026-12-31"
   added: "2026-11-12"
   updated: "2026-12-08"
-  result:
+  result: 对
 - zh: "法国政府撑过 2027 年 1 月底，不被倒阁"
   en: "French government survives to end of January 2027"
   p: 65
@@ -68,7 +68,7 @@
   until: "2026-12-16"
   added: "2026-11-15"
   updated: "2026-12-12"
-  result:
+  result: 对
 - zh: "欧央行执委会三个空缺中，德、法各得一席"
   en: "Germany and France each get one of the three vacant ECB board seats"
   p: 97
@@ -76,7 +76,7 @@
   until: "2026-12-31"
   added: "2026-11-15"
   updated: "2026-12-08"
-  result:
+  result: 对
 - zh: "布伦纳迈尔被定为欧央行下任首席经济学家（年底前）"
   en: "Brunnermeier named next ECB chief economist by year-end"
   p: 85
@@ -84,7 +84,7 @@
   until: "2026-12-31"
   added: "2026-11-15"
   updated: "2026-12-08"
-  result:
+  result: 对
 - zh: "美伊 2027 年 3 月底前宣布有明确生效日期的正式停火协议"
   en: "US and Iran announce a formal ceasefire with a set start date by end of March 2027"
   p: 30
