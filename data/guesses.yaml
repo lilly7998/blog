@@ -99,9 +99,11 @@
   result:
 - zh: "勒庞当选法国总统"
   en: "Marine Le Pen elected President of France"
-  p: 55
+  p: 58
+  p0: 55
   until: "2027-05-02"
   added: "2026-12-10"
+  updated: "2026-12-17"
   result:
 - zh: "梅洛尼在 2027 年大选后连任意大利总理"
   en: "Meloni stays Italy's prime minister after the 2027 election"
