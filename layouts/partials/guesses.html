@@ -93,7 +93,7 @@
   function render(){
     var L=hits?done.slice().sort(function(a,b){return a.hit===b.hit?(a.until<b.until?1:-1):(a.hit?-1:1)}):G;
     root.classList.toggle('gs-hits',hits);sc.classList.toggle('on',hits);
-    mode.textContent=hits?(ZH?'只看已揭晓的 '+done.length+' 条：绿色为猜中，红色为猜错；✓ 表示事情发生，✗ 表示没发生。再点一次返回全部。':'Showing '+done.length+' resolved calls: green = call right, red = call wrong; ✓ happened, ✗ didn't. Tap again for all.'):'';
+    mode.textContent=hits?(ZH?'只看已揭晓的 '+done.length+' 条：绿色为猜中，红色为猜错；✓ 表示事情发生，✗ 表示没发生。再点一次返回全部。':'Showing '+done.length+' resolved calls: green = call right, red = call wrong; ✓ happened, ✗ did not. Tap again for all.'):'';
     body.innerHTML=L.map(row).join('');body.scrollTop=0;upd();}
   function upd(){var n=hits?done.length:G.length,sc2=body.scrollHeight>body.clientHeight+2,end=body.scrollTop+body.clientHeight>=body.scrollHeight-4;
     body.classList.toggle('gs-fade',sc2&&!end);
