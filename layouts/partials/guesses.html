@@ -71,9 +71,9 @@
   var ZH=root.dataset.lang==='zh',G={{ hugo.Data.guesses | default slice | jsonify | safeJS }};
   var d=new Date(),today=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
   var T=ZH?{wait:'待核对',hit:'已应验',until:'有效期 ',made:'猜于 ',upd:'调于 ',was:'原'}:{wait:'pending',hit:'Hit rate',until:'until ',made:'made ',upd:'revised ',was:'was '};
-  G.forEach(function(g){g.old=g.until<today;var r=g.result;g.result=(r===true||r==='对'||r==='true')?true:(r===false||r==='错'||r==='false')?false:null});
+  G.forEach(function(g){g.old=g.until<today;var r=g.result;g.result=(r===true||r==='对'||r==='true')?true:(r===false||r==='错'||r==='false')?false:null;g.hit=g.result===null?null:((+g.p||0)>=50?g.result:!g.result)});
   G.sort(function(a,b){if(a.old!==b.old)return a.old?1:-1;if(a.until!==b.until)return (a.until<b.until?-1:1)*(a.old?-1:1);return a.added<b.added?1:a.added>b.added?-1:0});
-  var done=G.filter(function(g){return g.old&&(g.result===true||g.result===false)}),hit=done.filter(function(g){return g.result===true}).length;
+  var done=G.filter(function(g){return g.old&&(g.result===true||g.result===false)}),hit=done.filter(function(g){return g.hit===true}).length;
   var sc=root.querySelector('.gs-score'),body=root.querySelector('.gs-body'),more=root.querySelector('.gs-more'),mode=root.querySelector('.gs-mode'),hits=false;
   if(done.length){sc.hidden=false;sc.innerHTML=(ZH?'已应验 ':'Hits ')+'<b>'+hit+'/'+done.length+'</b> '+(ZH?'›':'›');
     sc.title=ZH?'点开查看已应验的预测':'Show resolved calls';
@@ -81,7 +81,7 @@
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
   function row(g){
     var r='';if(g.old){r=g.result===true?'<span class="gs-ok">✓</span>':g.result===false?'<span class="gs-bad">✗</span>':'<span class="gs-wait">'+T.wait+'</span>'}
-    var k=g.old&&g.result===true?' gs-hit':g.old&&g.result===false?' gs-miss':'';
+    var k=g.old&&g.hit===true?' gs-hit':g.old&&g.hit===false?' gs-miss':'';
     return '<div class="gs-row'+(g.old?' gs-old':'')+k+'">'+
       '<div class="c-t gs-dim">'+esc(ZH?g.zh:g.en)+'</div>'+
       '<div class="c-p gs-p gs-dim"><span class="gs-bar"><i style="width:'+(+g.p||0)+'%"></i></span><span class="gs-mono">'+esc(g.p)+'%</span>'+(g.p0!=null&&g.p0!==''?'<span class="gs-was">'+T.was+esc(g.p0)+'%</span>':'')+'</div>'+
@@ -91,9 +91,9 @@
       '<div class="c-m gs-mono gs-dim">'+T.until+esc(g.until)+' · '+T.made+esc(g.added)+(g.updated?' · '+T.upd+esc(g.updated):'')+'</div>'+
     '</div>'}
   function render(){
-    var L=hits?done.slice().sort(function(a,b){return a.result===b.result?(a.until<b.until?1:-1):(a.result?-1:1)}):G;
+    var L=hits?done.slice().sort(function(a,b){return a.hit===b.hit?(a.until<b.until?1:-1):(a.hit?-1:1)}):G;
     root.classList.toggle('gs-hits',hits);sc.classList.toggle('on',hits);
-    mode.textContent=hits?(ZH?'只看已揭晓的 '+done.length+' 条：绿色为应验，红色为落空。再点一次返回全部。':'Showing '+done.length+' resolved calls: green hit, red missed. Tap again for all.'):'';
+    mode.textContent=hits?(ZH?'只看已揭晓的 '+done.length+' 条：绿色为猜中，红色为猜错；✓ 表示事情发生，✗ 表示没发生。再点一次返回全部。':'Showing '+done.length+' resolved calls: green = call right, red = call wrong; ✓ happened, ✗ didn't. Tap again for all.'):'';
     body.innerHTML=L.map(row).join('');body.scrollTop=0;upd();}
   function upd(){var n=hits?done.length:G.length,sc2=body.scrollHeight>body.clientHeight+2,end=body.scrollTop+body.clientHeight>=body.scrollHeight-4;
     body.classList.toggle('gs-fade',sc2&&!end);

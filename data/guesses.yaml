@@ -30,7 +30,7 @@
   until: "2026-12-31"
   added: "2026-11-12"
   updated: "2026-12-12"
-  result:
+  result: 错
 - zh: "450 亿欧元援乌安排年底前凑齐，匈、斯、捷、保四国不参加"
   en: "€45bn for Ukraine in place by year-end without Hungary, Slovakia, Czechia, Bulgaria"
   p: 3
@@ -38,7 +38,7 @@
   until: "2026-12-31"
   added: "2026-11-12"
   updated: "2026-12-12"
-  result:
+  result: 错
 - zh: "德科斯接任欧央行行长（年底前拍板）"
   en: "Hernández de Cos named ECB president by year-end"
   p: 97
