@@ -1,0 +1,23 @@
+{{- $zh := ne .Page.Language.Lang "en" -}}
+<div id="newyear" class="not-prose" data-until="2027-02-01" style="text-align:left;margin:0 auto 1.8rem;max-width:56rem;border-radius:.9rem;overflow:hidden;border:1px solid rgba(148,163,184,.25);background:rgba(24,24,27,.55)">
+  <img src="{{ "images/newyear-2027.webp" | relURL }}" alt="{{ if $zh }}夕阳下放风筝的孩子们{{ else }}Children flying kites at sunset{{ end }}" loading="eager" style="display:block;width:100%;aspect-ratio:3/1.35;object-fit:cover;object-position:center 45%;margin:0">
+  <div style="padding:1.1rem 1.3rem 1.2rem;line-height:1.85;font-size:.95rem">
+  {{- if $zh }}
+    <div style="font-weight:700;font-size:1.15rem;margin-bottom:.6rem">2027 · 新年寄语</div>
+    <p style="margin:.4rem 0">站在 2026 年的最后一天回望，世界并不太平。从东欧到中东，再到苏丹，许多地方炮火未息，许多人在流离与失去中度过了这一年。</p>
+    <p style="margin:.4rem 0">可是，无论在哪一片土地上，人们心底的愿望从未改变：孩子能安心上学，老人能安享晚年，一家人能围坐着吃一顿安稳的饭。向往和平、追求幸福，是人类跨越时代与国界的共同语言。</p>
+    <p style="margin:.4rem 0">回看文明走过的路，它最可贵的进步，不在于征服了多少土地、造出了多少机器，而在于让越来越多的个体活得更有尊严、更安全、更幸福，也让人类这个物种得以延续，生生不息。</p>
+    <p style="margin:.4rem 0">愿 2027 年，战火少一些，笑声多一些；愿每一个普通人，都被这个世界温柔以待。愿一切，越来越好。</p>
+    <p style="margin:.7rem 0 0;text-align:right">新年快乐。<br>—— Andy</p>
+  {{- else }}
+    <div style="font-weight:700;font-size:1.15rem;margin-bottom:.6rem">2027 · A New Year's Note</div>
+    <p style="margin:.4rem 0">On the last day of 2026, the world is far from calm. From Eastern Europe to the Middle East to Sudan, the guns have not fallen silent, and many have spent this year in displacement and loss.</p>
+    <p style="margin:.4rem 0">Yet wherever people live, the hope in their hearts has not changed: that children can go to school without fear, that the old can grow older in peace, that a family can sit down together to an unhurried meal. The longing for peace and the pursuit of happiness are a language humanity has spoken across every age and every border.</p>
+    <p style="margin:.4rem 0">Looking back along the road of civilization, its most precious progress lies not in how much land was conquered or how many machines were built, but in letting more and more people live with dignity, safety and happiness, and in carrying our species onward, generation after generation.</p>
+    <p style="margin:.4rem 0">May 2027 bring fewer guns and more laughter. May every ordinary person be met by the world with kindness. May everything keep getting better.</p>
+    <p style="margin:.7rem 0 0;text-align:right">Happy New Year.<br>— Andy</p>
+  {{- end }}
+    <div style="font-size:.7rem;opacity:.55;margin-top:.6rem">{{ if $zh }}图：saretsayon / Pexels，柬埔寨乡间放风筝的孩子{{ else }}Photo: saretsayon / Pexels, children flying kites in rural Cambodia{{ end }}</div>
+  </div>
+</div>
+<script>(function(){var n=document.getElementById('newyear');if(n&&new Date()>=new Date(n.dataset.until+'T00:00:00'))n.style.display='none';})();</script>
